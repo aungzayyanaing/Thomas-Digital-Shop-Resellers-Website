@@ -41,6 +41,8 @@ Each product shows its available plans and durations. Prices and plans change, s
 
 - `index.html` — the reseller website (single-page static site; Tailwind CSS via CDN and vanilla JavaScript, no build step)
 - `LICENSE` — MIT License
+-  `README.md` - this file
+-   `DAILY_LOG.md` - daily activity log
 
 ## View locally
 
