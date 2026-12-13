@@ -46,7 +46,7 @@ Each product shows its available plans and durations. Prices and plans change, s
 
 ## View locally
 
-Open `index.html` in a browser, or serve the folder with any static file server. An internet connection is needed for the CDN assets (Tailwind CSS, Font Awesome, and Google Fonts) used by the page.
+Open `index.html` in a browser, or serve the folder with any static file server. An internet connection is needed for the CDN assets (Tailwind CSS, Font Awesome, and Google Fonts) used by the page and the remotely hosted product images.
 
 ## Contact
 
